@@ -1,0 +1,16 @@
+llama-index-core>=0.14.0
+llama-index-llms-openai-like>=0.2.0
+llama-index-embeddings-ollama>=0.3.0
+llama-index-retrievers-bm25>=0.7.0
+jieba>=0.42.0
+openai>=1.0.0
+streamlit>=1.39.0
+python-dotenv>=1.0.0
+pydantic>=2.8.0
+requests>=2.31.0
+ragas>=0.2.0
+langchain-openai>=0.2.0
+langchain-ollama>=0.2.0
+matplotlib>=3.8.0
+pandas>=2.0.0
+datasets>=2.0.0

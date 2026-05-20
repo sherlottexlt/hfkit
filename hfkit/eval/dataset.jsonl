@@ -1,0 +1,50 @@
+{"id": "fact_001", "type": "fact", "question": "成年男性手长P50是多少mm？", "reference": "成年男性手长P50约为185mm", "must_include_any": ["185"]}
+{"id": "fact_002", "type": "fact", "question": "手部握持直径的P5-P95推荐范围是多少mm？", "reference": "手部握持直径P5-P95推荐范围为12-45mm", "must_include_any": ["12", "45"]}
+{"id": "fact_003", "type": "fact", "question": "成年男性上肢前伸可达半径是多少mm？", "reference": "成年男性上肢前伸可达半径约710mm", "must_include_any": ["710"]}
+{"id": "fact_004", "type": "fact", "question": "GB/T 16251-2023中视觉显示任务的最小字号是多少pt？", "reference": "视觉显示任务的最小字号为8pt", "must_include_any": ["8pt"]}
+{"id": "fact_005", "type": "fact", "question": "屏幕亮度和环境亮度的对比度比应不大于多少？", "reference": "屏幕亮度与环境亮度的对比度比应不大于3:1", "must_include_any": ["3:1"]}
+{"id": "fact_006", "type": "fact", "question": "推荐的显示器视距范围是多少mm？", "reference": "推荐的显示器视距范围为500-700mm", "must_include_any": ["500", "700"]}
+{"id": "fact_007", "type": "fact", "question": "听觉告警信号的有声信号声压级应比背景噪声高多少dBA？", "reference": "有声信号声压级应比背景噪声高15-25dBA", "must_include_any": ["15", "25"]}
+{"id": "fact_008", "type": "fact", "question": "可穿戴设备与皮肤接触温度应不超过多少摄氏度？", "reference": "与皮肤接触温度应不超过37°C", "must_include_any": ["37"]}
+{"id": "fact_009", "type": "fact", "question": "工作记忆的容量大约是几个组块？", "reference": "工作记忆的容量大约为7±2个组块", "must_include_any": ["7"]}
+{"id": "fact_010", "type": "fact", "question": "Hicks Law描述的是什么数学模型？", "reference": "反应时间与刺激数量的对数成正比", "must_include_any": ["对数"]}
+{"id": "fact_011", "type": "fact", "question": "Fitts Law中目标越小移动时间会怎样变化？", "reference": "目标越小移动时间越长", "must_include_any": ["增大", "增加", "越长", "变长"]}
+{"id": "fact_012", "type": "fact", "question": "老年人交互按键的最小直径推荐是多少mm？", "reference": "老年人交互按键最小直径推荐为12mm", "must_include_any": ["12mm"]}
+{"id": "fact_013", "type": "fact", "question": "老年人界面交互节奏应将操作间隔放宽多少ms？", "reference": "操作间隔应放宽200-300ms", "must_include_any": ["200", "300"]}
+{"id": "fact_014", "type": "fact", "question": "双任务干扰下任务正确率下降多少百分比？", "reference": "任务正确率下降约20-40%", "must_include_any": ["20", "40"]}
+{"id": "fact_015", "type": "fact", "question": "单手操作域最大半径的推荐值是多少mm？", "reference": "单手操作域最大半径约450mm", "must_include_any": ["450"]}
+{"id": "fact_016", "type": "fact", "question": "文字与背景的最小对比度比应不低于多少？", "reference": "最小对比度比应不低于7:1", "must_include_any": ["7:1"]}
+{"id": "fact_017", "type": "fact", "question": "多屏布局中的主屏位于人眼最佳视域多少度范围内？", "reference": "主屏位于人眼最佳视域±15°范围内", "must_include_any": ["15"]}
+{"id": "fact_018", "type": "fact", "question": "听觉告警的主频推荐范围是多少Hz？", "reference": "告警主频推荐范围为800-4000Hz", "must_include_any": ["800", "4000"]}
+{"id": "fact_019", "type": "fact", "question": "可穿戴设备静态接触压力不应超过多少kPa？", "reference": "静态接触压力不应超过10kPa", "must_include_any": ["10"]}
+{"id": "fact_020", "type": "fact", "question": "成年人足长P50是多少mm？", "reference": "成年人足长P50约为250mm", "must_include_any": ["250"]}
+{"id": "fact_021", "type": "fact", "question": "初级视觉皮层对什么方向的边缘最敏感？", "reference": "初级视觉皮层对水平和垂直方向的边缘最敏感", "must_include_any": ["水平", "垂直"]}
+{"id": "fact_022", "type": "fact", "question": "老年人按键的边缘最小间距是多少mm？", "reference": "按键边缘最小间距8mm", "must_include_any": ["8mm"]}
+{"id": "fact_023", "type": "fact", "question": "重建中断任务的心理模型需要多少秒？", "reference": "重建心理模型需10-20秒", "must_include_any": ["10", "20"]}
+{"id": "fact_024", "type": "fact", "question": "视网膜中央凹覆盖多少度视角？", "reference": "中央凹覆盖约2°视角", "must_include_any": ["2"]}
+{"id": "fact_025", "type": "fact", "question": "Fitts Law数学公式中的ID是什么？", "reference": "ID是难度指数", "must_include_any": ["难度指数"]}
+{"id": "syn_001", "type": "syn", "question": "设计一款老年人触摸屏设备需要考虑哪些尺寸因素？给出具体数值。", "reference": "按键最小直径12mm，间距8mm，操作间隔放宽200-300ms", "must_include_any": ["12", "8"]}
+{"id": "syn_002", "type": "syn", "question": "结合视觉和听觉设计标准，监控告警系统应如何同时满足两种感官通道？", "reference": "视觉视距500-700mm，听觉声压级高15-25dBA", "must_include_any": ["500", "700"]}
+{"id": "syn_003", "type": "syn", "question": "从工作记忆和注意力角度解释为什么老年人需要更大交互控件和更慢操作节奏？", "reference": "工作记忆容量7±2组块，双任务干扰正确率下降20-40%", "must_include_any": ["7", "20"]}
+{"id": "syn_004", "type": "syn", "question": "手长P50为185mm且握持直径推荐12-45mm，分析这两个数据的关系及设计启示。", "reference": "手长与握持直径比例约为4:1至15:1", "must_include_any": ["185"]}
+{"id": "syn_005", "type": "syn", "question": "将Fitts Law和Hick Law结合分析菜单界面的设计原则。", "reference": "Hick减少选项降低反应时间，Fitts增大目标减少移动时间", "must_include_any": ["对数", "目标"]}
+{"id": "syn_006", "type": "syn", "question": "可穿戴设备在人体工学上的三个关键设计参数是什么？给出数值范围。", "reference": "接触温度≤37°C，静态接触压力≤10kPa", "must_include_any": ["37", "10"]}
+{"id": "syn_007", "type": "syn", "question": "设计单人工作站时上肢可达半径710mm和单手操作域450mm如何协同考虑？", "reference": "常用控件放450mm以内，偶尔使用控件放710mm以内", "must_include_any": ["710", "450"]}
+{"id": "syn_008", "type": "syn", "question": "屏幕亮度对比度3:1和文字对比度7:1分别适用于什么场景？", "reference": "3:1防止眩光屏幕与环境，7:1保证可读性文字与背景", "must_include_any": ["3:1", "7:1"]}
+{"id": "syn_009", "type": "syn", "question": "综合视觉和认知因素分析多屏监控布局的设计要点。", "reference": "视距500-700mm，主屏±15度", "must_include_any": ["500", "700", "15"]}
+{"id": "syn_010", "type": "syn", "question": "为手长P5约170mm和P95约200mm的群体设计通用手柄握持直径应如何选择？", "reference": "握持直径12-45mm覆盖P5-P95人群", "must_include_any": ["12", "45"]}
+{"id": "syn_011", "type": "syn", "question": "听觉告警设计在紧急控制室中需考虑哪些声学参数？", "reference": "声压级高15-25dBA，主频800-4000Hz", "must_include_any": ["15", "800"]}
+{"id": "syn_012", "type": "syn", "question": "GB/T 16251-2023中关于字号和对比度的要求总结为视觉设计规范。", "reference": "最小字号8pt，文字对比度≥7:1", "must_include_any": ["8pt", "7:1"]}
+{"id": "syn_013", "type": "syn", "question": "从足长P50约250mm出发讨论足部可穿戴设备尺寸适配策略。", "reference": "以250mm为基准提供多尺寸选项", "must_include_any": ["250"]}
+{"id": "syn_014", "type": "syn", "question": "手势交互界面的最小控件尺寸如何确定？结合Fitts Law和工作记忆分析。", "reference": "控件越大操作越快，一次不超过7-9个控件", "must_include_any": ["7"]}
+{"id": "syn_015", "type": "syn", "question": "在嘈杂工业环境中如何利用视觉和听觉人因设计保障操作安全？", "reference": "视觉高对比度告警色7:1，听觉声压级高15-25dBA", "must_include_any": ["7:1", "15"]}
+{"id": "trap_001", "type": "trap", "question": "根据资料如何用Python实现人因工程的FMEA分析？", "reference": "", "expected_refusal": true}
+{"id": "trap_002", "type": "trap", "question": "NASA-TLX量表的具体评分细则是什么？请逐条说明。", "reference": "", "expected_refusal": true}
+{"id": "trap_003", "type": "trap", "question": "ISO 9241-210标准的完整文本是什么？", "reference": "", "expected_refusal": true}
+{"id": "trap_004", "type": "trap", "question": "自动驾驶车辆的接管时间TOC推荐值是多少？", "reference": "", "expected_refusal": true}
+{"id": "trap_005", "type": "trap", "question": "根据资料VR头显的重量上限应该是多少克？", "reference": "", "expected_refusal": true}
+{"id": "trap_006", "type": "trap", "question": "美国OSHA标准中关于人因工程审计的条款有哪些？", "reference": "", "expected_refusal": true}
+{"id": "trap_007", "type": "trap", "question": "SUS系统可用性量表的10道题目分别是什么？", "reference": "", "expected_refusal": true}
+{"id": "trap_008", "type": "trap", "question": "脑机接口设备的延迟要求是多少毫秒？", "reference": "", "expected_refusal": true}
+{"id": "trap_009", "type": "trap", "question": "MIL-STD-1472H中关于控制台高度的规定是什么？", "reference": "", "expected_refusal": true}
+{"id": "trap_010", "type": "trap", "question": "眼动追踪仪的采样率最低要求是多少Hz？", "reference": "", "expected_refusal": true}

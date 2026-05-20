@@ -1,0 +1,13 @@
+{
+  "rerank": "off",
+  "rewrite": "on",
+  "n_fact_synth": 39,
+  "n_trap": 10,
+  "faithfulness": 0.673,
+  "answer_relevancy": 0.654,
+  "context_precision": 0.2,
+  "context_recall": 0.244,
+  "citation_accuracy": 0.897,
+  "keyword_hit_rate": 0.564,
+  "refusal_accuracy": 1.0
+}

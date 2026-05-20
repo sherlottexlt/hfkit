@@ -1,0 +1,17 @@
+# .env should NOT be committed
+.env
+.env.template
+
+# Python virtual environments
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data
+data/feedback.jsonl
+# data/index/   # Committed for cloud deployment (pre-built with SiliconFlow embedding)
